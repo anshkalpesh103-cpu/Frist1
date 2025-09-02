@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link href="../CSS/sakura.css" rel="stylesheet"/>
+    <title></title>
+</head>
+
+
+
+<body>
+    <header>
+
+        <nav id="nav">
+            <a href="#area1">Home</a>
+            <a href="#area2">About</a>
+            <a href="#area3">Services</a>
+            <a href="#area4">Portfolio</a>
+            <a href="#area5">Contact</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+
+        </div>
+    </header>
+
+
+    <div id="area1">
+        <canvas id="scene"></canvas>
+
+        <div class="logo-3d-wrapper">
+            <div class="logo-3d" id="logo3d">
+                <img src="../image/ChatGPT Image Sep 2, 2025, 11_59_01 AM.png" alt="Sakura Logo" />
+            </div>
+        </div>
+
+        <div class="text1">
+            <h1>Designing Your Digital Dreams</h1>
+            <h2>Building Beautiful, Functional Websites.</h2>
+        </div>
+    </div>
+
+    <div id="area2">
+        <section class="portfolio">
+            <div class="text-area">
+                <h2 id="work-title">Project Title 1</h2>
+                <p id="work-desc">Project 1, Movie trailer.</p>
+            </div>
+            <div class="image-area">
+                <div class="image-list">
+                    <img onclick="selectWork(0)" src="../image/Screenshot 2025-09-02 175007.png" alt="Project 1">
+                    <img onclick="selectWork(1)" src="../image/comis.png" alt="Project 2">
+                    <img onclick="selectWork(2)" src="../image/logo.png" alt="Project 3">
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="area3">
+        <section class="services-graphic">
+            <h2>Our Services</h2>
+            <div class="services-container">
+                <div class="service-card card1">
+                    <div class="icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, modern websites tailored to your needs.</p>
+                </div>
+                <div class="service-card card2">
+                    <div class="icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <p>Creative designs that make your brand visually stand out.</p>
+                </div>
+                <div class="service-card card3">
+                    <div class="icon">🖌️</div>
+                    <h3>Logo Design</h3>
+                    <p>Custom logos that reflect your brand identity.</p>
+                </div>
+                <div class="service-card card4">
+                    <div class="icon">🎬</div>
+                    <h3>Motion Graphics</h3>
+                    <p>Animated graphics and videos to bring your content to life.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="area4">
+        <section id="gallery">
+            <h2>MY WORK</h2>
+            <div class="gallery-box">
+                <div class="gallery-grid">
+                    <!-- Example images -->
+                    <div class="gallery-item"><img src="../image/page8.png" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="../image/page7.png" alt="Gallery 2"></div>
+                    <div class="gallery-item"><img src="../image/page6.png" alt="Gallery 3"></div>
+                    <div class="gallery-item"><img src="../image/page5.png" alt="Gallery 4"></div>
+                    <div class="gallery-item"><img src="../image/page4.png" alt="Gallery 5"></div>
+                    <div class="gallery-item"><img src="../image/Screenshot 2025-09-02 175007.png" alt="Gallery 6"></div>
+                    <div class="gallery-item"><img src="../image/comis.png" alt="Gallery 7"></div>
+                    <div class="gallery-item"><img src="../image/comicbookpag1.png" alt="Gallery 8"></div>
+                    <div class="gallery-item"><img src="../image/page3.png" alt="Gallery 9"></div>
+                    <div class="gallery-item"><img src="../image/page2.png" alt="Gallery 10"></div>
+                    <div class="gallery-item"><img src="../image/logo.png" alt="Gallery11"></div>
+                    <!-- Repeat up to 34 images -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+        <span class="close">&times;</span>
+        <span class="prev">&#10094;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <span class="next">&#10095;</span>
+    </div>
+    <div id="area5">
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-container">
+
+
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message, not currtly working" rows="6" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p>anshkalpesh260@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p>+4407405792886</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Address</h3>
+                        <p>Leicester, United Kingdom</p>
+                    </div>
+                    <div class="info-item social">
+                        <h3>Follow Us</h3>
+                        <p>
+                            <a href="https://www.instagram.com/officalsakura_studio/" target="_blank" class="instagram-icon">
+                                <svg width="30" height="30" viewBox="0 0 512 512" fill="#E1306C" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M349.33 69.33H162.67C105.33 69.33 69.33 105.33 69.33 162.67V349.33C69.33 406.67 105.33 442.67 162.67 442.67H349.33C406.67 442.67 442.67 406.67 442.67 349.33V162.67C442.67 105.33 406.67 69.33 349.33 69.33ZM256 342.67C198.67 342.67 154.67 298.67 154.67 241.33C154.67 184 198.67 140 256 140C313.33 140 357.33 184 357.33 241.33C357.33 298.67 313.33 342.67 256 342.67ZM370.67 128C358.67 128 349.33 137.33 349.33 149.33C349.33 161.33 358.67 170.67 370.67 170.67C382.67 170.67 392 161.33 392 149.33C392 137.33 382.67 128 370.67 128Z" />
+                                </svg>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                <div class="map-info">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9685.993421710773!2d-1.14178096772256!3d52.6329088265763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4877611f2d96bcb7%3A0x6c216a818f1e4d12!2sCity%20Centre%2C%20Leicester!5e0!3m2!1sen!2suk!4v1756821092109!5m2!1sen!2suk"
+                                width="600"
+                                height="450"
+                                style="border:0;"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="script.js"></script>
+
+
+    <script src="../JAVA/JavaScript.js"></script>
+</body>
+</html>
